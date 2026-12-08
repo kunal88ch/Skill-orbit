@@ -34,7 +34,7 @@ SkillOrbit follows a client-server architecture:
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/swapavan11/SkillOrbit.git
+   git clone https://github.com/kunal88ch/SkillOrbit.git
    ```
 2. Install dependencies:
    ```sh
